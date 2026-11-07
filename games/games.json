@@ -1,0 +1,46 @@
+{
+  "games": [
+    {
+      "id": "com.gzso.greattreevillage",
+      "name": "Great Tree Village",
+      "pitch": "Grow a cosy animal town around a giant tree.",
+      "icon": "https://gzso007-dev.github.io/games/icons/greattreevillage.png",
+      "released": false
+    },
+    {
+      "id": "com.wreckingrun.runner",
+      "name": "Wrecking Run",
+      "pitch": "Roll a wrecking ball through endless voxel towns.",
+      "icon": "https://gzso007-dev.github.io/games/icons/wreckingrun.png",
+      "released": false
+    },
+    {
+      "id": "com.gobcorp.idlefactory",
+      "name": "GobCorp",
+      "pitch": "Goblins turn a little mine into an absurd industrial empire.",
+      "icon": "https://gzso007-dev.github.io/games/icons/gobcorp.png",
+      "released": false
+    },
+    {
+      "id": "com.gzso.trashbandits",
+      "name": "Acorn Market",
+      "pitch": "Grow a tiny forest shop into a huge animal mall.",
+      "icon": "",
+      "released": false
+    },
+    {
+      "id": "com.gzso.wobblyzoo",
+      "name": "Wobbly Zoo",
+      "pitch": "Stack wooden toy animals into the tallest wobbly tower.",
+      "icon": "",
+      "released": false
+    },
+    {
+      "id": "com.kealon.astrallander",
+      "name": "Astral Lander",
+      "pitch": "One-thumb moon landings with voxel fireworks.",
+      "icon": "",
+      "released": false
+    }
+  ]
+}
