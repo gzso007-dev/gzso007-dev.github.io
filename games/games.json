@@ -41,6 +41,13 @@
       "pitch": "One-thumb moon landings with voxel fireworks.",
       "icon": "",
       "released": false
+    },
+    {
+      "id": "com.gzso.voxelcity",
+      "name": "Voxel City",
+      "pitch": "Smash through a toy voxel city in cartoon car chases and turf wars.",
+      "icon": "",
+      "released": false
     }
   ]
 }
