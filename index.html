@@ -1,6 +1,382 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kealon</title>
-<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#222;background:#fff}@media (prefers-color-scheme:dark){body{color:#ddd;background:#161616}a{color:#8ab4f8}}</style></head>
-<body><h1>Kealon</h1><p>Mobile games.</p><ul><li>GobCorp — <a href="/gobcorp-privacy/">Privacy policy</a></li><li>Wrecking Run — <a href="/wreckingrun-privacy/">Privacy policy</a></li></ul><p>Contact: <a href="mailto:kealon.dev@gmail.com">kealon.dev@gmail.com</a></p></body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kealon · Small games, big smiles</title>
+<meta name="description" content="Kealon is an independent mobile game studio based in Paris, making small, cozy, hands-on games.">
+<!-- Google Search Console: paste your verification meta tag on the next line -->
+<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='28' fill='%23ff6b57'/><text x='50' y='70' font-size='62' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' fill='%23fff8ef'>K</text></svg>">
+<style>
+  :root {
+    --cream: #fff8ef;
+    --paper: #fffdf9;
+    --ink: #2b2240;
+    --ink-soft: #5d5470;
+    --coral: #ff6b57;
+    --sun: #ffc94a;
+    --mint: #5fd3b3;
+    --sky: #7aa8ff;
+    --plum: #b07cff;
+    --radius: 28px;
+    --shadow: 0 6px 0 rgba(43, 34, 64, 0.12), 0 18px 40px rgba(43, 34, 64, 0.10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Nunito", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .logo { font-family: "Fredoka", "Nunito", sans-serif; line-height: 1.1; }
+  a { color: inherit; }
+  .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+
+  /* ---------- Nav ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(255, 248, 239, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid rgba(43, 34, 64, 0.06);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
+  .logo-mark {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: var(--coral); color: var(--cream);
+    display: grid; place-items: center; font-size: 1.4rem;
+    box-shadow: 0 4px 0 #d94a38;
+    transform: rotate(-6deg);
+  }
+  nav ul { display: flex; gap: 28px; list-style: none; font-weight: 700; }
+  nav ul a { text-decoration: none; color: var(--ink-soft); transition: color .2s; }
+  nav ul a:hover { color: var(--coral); }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; padding: 110px 0 140px; text-align: center; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(2px); opacity: .55; animation: float 9s ease-in-out infinite; z-index: -1; }
+  .b1 { width: 260px; height: 260px; background: var(--sun); top: 40px; left: -60px; }
+  .b2 { width: 180px; height: 180px; background: var(--mint); top: 260px; right: 4%; animation-delay: -3s; }
+  .b3 { width: 120px; height: 120px; background: var(--plum); top: 30px; right: 22%; animation-delay: -6s; opacity: .35; }
+  .b4 { width: 90px; height: 90px; background: var(--sky); bottom: 40px; left: 18%; animation-delay: -4s; opacity: .45; }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-22px) scale(1.04); }
+  }
+  .tag {
+    display: inline-block; padding: 8px 18px; border-radius: 999px;
+    background: var(--paper); box-shadow: var(--shadow);
+    font-weight: 700; font-size: .95rem; color: var(--ink-soft);
+    margin-bottom: 28px;
+  }
+  .tag span { color: var(--coral); }
+  .hero h1 { font-size: clamp(2.8rem, 7vw, 5.4rem); font-weight: 700; letter-spacing: -0.02em; }
+  .hero h1 .pop {
+    color: var(--coral); display: inline-block;
+    animation: wobble 3.5s ease-in-out infinite;
+  }
+  @keyframes wobble {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg) translateY(-4px); }
+  }
+  .hero p { max-width: 620px; margin: 26px auto 40px; font-size: 1.2rem; color: var(--ink-soft); }
+  .btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    font-family: "Fredoka", sans-serif; font-weight: 600; font-size: 1.1rem;
+    padding: 15px 30px; border-radius: 18px; text-decoration: none;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn-main { background: var(--coral); color: var(--cream); box-shadow: 0 6px 0 #d94a38; }
+  .btn-alt { background: var(--paper); color: var(--ink); box-shadow: 0 6px 0 rgba(43,34,64,.15); }
+  .btn:hover { transform: translateY(-3px); }
+  .btn:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0,0,0,.2); }
+
+  /* ---------- Section ---------- */
+  section { padding: 90px 0; }
+  .eyebrow { font-weight: 700; color: var(--coral); text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; }
+  h2 { font-size: clamp(2rem, 4.5vw, 3rem); margin: 8px 0 16px; }
+  .lead { color: var(--ink-soft); font-size: 1.12rem; max-width: 640px; }
+
+  /* ---------- Games ---------- */
+  .games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; margin-top: 48px; }
+  .game {
+    background: var(--paper); border-radius: var(--radius); overflow: hidden;
+    box-shadow: var(--shadow); transition: transform .25s;
+  }
+  .game:hover { transform: translateY(-8px) rotate(-.6deg); }
+  .art { height: 200px; position: relative; overflow: hidden; display: grid; place-items: center; }
+  .art .emoji { font-size: 5.4rem; filter: drop-shadow(0 8px 0 rgba(0,0,0,.12)); transition: transform .3s; }
+  .game:hover .emoji { transform: scale(1.12) rotate(6deg); }
+  .art::before, .art::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.22); }
+  .art::before { width: 160px; height: 160px; top: -50px; right: -40px; }
+  .art::after { width: 90px; height: 90px; bottom: -30px; left: 20px; }
+  .a1 { background: linear-gradient(135deg, #ff8a5c, #ff5e7e); }
+  .a2 { background: linear-gradient(135deg, #6ed49b, #3fae8e); }
+  .a3 { background: linear-gradient(135deg, #8fb4ff, #b07cff); }
+  .game-body { padding: 26px 28px 30px; }
+  .game h3 { font-size: 1.6rem; margin-bottom: 8px; }
+  .game p { color: var(--ink-soft); }
+  .pill {
+    display: inline-block; margin-top: 18px; padding: 6px 14px; border-radius: 999px;
+    font-weight: 700; font-size: .85rem; background: var(--cream); color: var(--ink-soft);
+  }
+  .pill::before { content: "●"; color: var(--sun); margin-right: 7px; }
+  a.pill { text-decoration: none; }
+  .art .key { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: transform .3s; }
+  .game:hover .art .key { transform: scale(1.05); }
+  .art .icon { width: 128px; height: 128px; border-radius: 30px; box-shadow: 0 8px 0 rgba(0,0,0,.12); z-index: 1; transition: transform .3s; }
+  .game:hover .art .icon { transform: scale(1.08) rotate(4deg); }
+  .pill.live { background: var(--coral); color: var(--cream); }
+  .pill.live::before { content: "▶"; color: var(--cream); }
+  .policy { display: inline-block; margin: 18px 0 0 12px; font-size: .85rem; color: var(--ink-soft); }
+  .policy:hover { color: var(--coral); }
+
+  /* ---------- About ---------- */
+  .about { background: var(--ink); color: var(--cream); border-radius: 48px; width: min(1180px, 96vw); margin: 0 auto; position: relative; overflow: hidden; }
+  .about .lead { color: #cfc7e0; }
+  .about .eyebrow { color: var(--sun); }
+  .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; margin-top: 46px; }
+  .value { background: rgba(255,255,255,.06); border: 2px solid rgba(255,255,255,.08); border-radius: 22px; padding: 26px; }
+  .value .icon { font-size: 2rem; margin-bottom: 12px; }
+  .value h3 { font-size: 1.25rem; margin-bottom: 6px; }
+  .value p { color: #cfc7e0; font-size: .98rem; }
+  .about .sparkle { position: absolute; font-size: 2rem; opacity: .25; animation: float 7s ease-in-out infinite; }
+
+  /* ---------- Contact ---------- */
+  .contact-card {
+    background: var(--paper); border-radius: 40px; box-shadow: var(--shadow);
+    padding: 64px 40px; text-align: center; position: relative; overflow: hidden;
+  }
+  .contact-card::before {
+    content: ""; position: absolute; inset: auto -80px -120px auto; width: 300px; height: 300px;
+    border-radius: 50%; background: var(--sun); opacity: .25;
+  }
+  .contact-card .lead { margin: 0 auto 32px; }
+  .mail {
+    font-family: "Fredoka", sans-serif; font-size: clamp(1.3rem, 3.5vw, 2rem); font-weight: 600;
+    color: var(--coral); text-decoration: none; border-bottom: 3px dashed rgba(255,107,87,.4);
+  }
+  .mail:hover { border-bottom-style: solid; }
+
+  /* ---------- Footer / Legal ---------- */
+  footer { padding: 60px 0 40px; color: var(--ink-soft); font-size: .95rem; }
+  .foot-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; margin-bottom: 30px; }
+  .foot-links { display: flex; gap: 22px; flex-wrap: wrap; font-weight: 700; }
+  .foot-links a { text-decoration: none; }
+  .foot-links a:hover { color: var(--coral); }
+  details { background: var(--paper); border-radius: 20px; padding: 18px 24px; box-shadow: 0 3px 0 rgba(43,34,64,.08); }
+  summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+  .legal { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; font-size: .9rem; }
+  .legal h4 { font-family: "Fredoka", sans-serif; color: var(--ink); margin-bottom: 4px; }
+  .copy { text-align: center; margin-top: 30px; font-size: .88rem; }
+
+  /* ---------- Reveal ---------- */
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 640px) {
+    nav ul { gap: 16px; font-size: .92rem; }
+    .hero { padding: 80px 0 100px; }
+    .about { border-radius: 32px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="logo-mark">K</span>Kealon</a>
+    <ul>
+      <li><a href="#games">Games</a></li>
+      <li><a href="#about">Studio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+  <div class="wrap">
+    <div class="tag">🎮 Independent game studio · <span>Paris</span></div>
+    <h1>Small games,<br><span class="pop">big smiles.</span></h1>
+    <p>Kealon makes cozy, hands-on mobile games full of cute critters, silly physics and little moments of joy. Easy to pick up, hard to put down, and never pushy.</p>
+    <div class="btns">
+      <a href="#games" class="btn btn-main">See our games</a>
+      <a href="#contact" class="btn btn-alt">Say hello</a>
+    </div>
+  </div>
+</header>
+
+<section id="games">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Our games</div>
+      <h2>Coming soon to your pocket</h2>
+      <p class="lead">Our first titles are almost ready to launch on Google Play. Here's a sneak peek.</p>
+    </div>
+    <div class="games-grid" id="games-grid">
+      <!-- Shown only if games.json cannot be loaded; the script below replaces these cards. -->
+      <article class="game reveal">
+        <div class="art a1"><span class="emoji">💥</span></div>
+        <div class="game-body">
+          <h3>Wrecking Run</h3>
+          <p>Smash, crash and bash your way through towering obstacles. The more chaos, the better.</p>
+          <span class="pill">Coming soon</span>
+        </div>
+      </article>
+      <article class="game reveal">
+        <div class="art a2"><span class="emoji">🌳</span></div>
+        <div class="game-body">
+          <h3>Great Tree Village</h3>
+          <p>Build a cozy village in a giant tree and help its adorable animal residents thrive.</p>
+          <span class="pill">Coming soon</span>
+        </div>
+      </article>
+      <article class="game reveal">
+        <div class="art a3"><span class="emoji">🦒</span></div>
+        <div class="game-body">
+          <h3>Wobbly Zoo</h3>
+          <p>A zoo where nothing stands still. Keep your wobbly animals happy and upright.</p>
+          <span class="pill">Coming soon</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <span class="sparkle" style="top:40px;right:60px">✦</span>
+  <span class="sparkle" style="bottom:50px;left:50px;animation-delay:-3s">✦</span>
+  <div class="wrap reveal">
+    <div class="eyebrow">The studio</div>
+    <h2>Made with care, one game at a time</h2>
+    <p class="lead">Kealon is a one-person indie studio. Every game is designed, built and polished by hand, with a focus on the fun of <em>doing</em>: tapping, tossing, building and watching things happen.</p>
+    <div class="values">
+      <div class="value">
+        <div class="icon">🧸</div>
+        <h3>Cute first</h3>
+        <p>A shared cast of chibi animals that pop up across our games.</p>
+      </div>
+      <div class="value">
+        <div class="icon">🤲</div>
+        <h3>Hands-on fun</h3>
+        <p>Games you feel in your fingertips, not spreadsheets in disguise.</p>
+      </div>
+      <div class="value">
+        <div class="icon">🌿</div>
+        <h3>Fair play</h3>
+        <p>Light, non-intrusive monetization. No tricks, no pressure.</p>
+      </div>
+      <div class="value">
+        <div class="icon">💬</div>
+        <h3>Player feedback</h3>
+        <p>Every game lets you talk to us directly. We read it all.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Questions, ideas or bug reports?</h2>
+      <p class="lead">We'd love to hear from you. Drop us a line and we'll get back to you as soon as we can.</p>
+      
+      <a class="mail" href="mailto:kealon.dev@gmail.com">kealon.dev@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a href="#" class="logo"><span class="logo-mark">K</span>Kealon</a>
+      <div class="foot-links">
+        <a href="/privacy.html">Privacy policy</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <details>
+      <summary>Mentions légales / Legal notice</summary>
+      <div class="legal">
+        <div>
+          <h4>Éditeur du site</h4>
+          <p>Kealon<br>Sergio Gonzalez Secades, Entrepreneur individuel<br>SIREN 133 537 480 · SIRET 133 537 480 00013<br>Code APE 5821Z<br>173 rue de Courcelles, 75017 Paris, France</p>
+        </div>
+        <div>
+          <h4>Contact &amp; publication</h4>
+          <p>Directeur de la publication : Sergio Gonzalez Secades<br>E-mail : <a href="mailto:kealon.dev@gmail.com">kealon.dev@gmail.com</a></p>
+        </div>
+        <div>
+          <h4>Hébergement</h4>
+          <p>GitHub, Inc.<br>88 Colin P. Kelly Jr. Street<br>San Francisco, CA 94107, USA<br>pages.github.com</p>
+        </div>
+      </div>
+    </details>
+
+    <p class="copy">© <span id="yr">2026</span> Kealon. Made with ♥ in Paris.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+  // Game cards come from the same list the games read for "More games".
+  const PLAY = "https://play.google.com/store/apps/details?id=";
+  const GRADIENTS = ["a1", "a2", "a3"];
+  const EMOJI = ["🎮", "✨", "🧸"];
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+  function card(g, i) {
+    const live = g.released === true;
+    const c = el("article", "game reveal");
+    const art = el("div", "art " + GRADIENTS[i % GRADIENTS.length]);
+    if (g.art) { const img = el("img", "key"); img.src = g.art; img.alt = ""; img.loading = "lazy"; art.append(img); }
+    else if (g.icon) { const img = el("img", "icon"); img.src = g.icon; img.alt = ""; img.loading = "lazy"; art.append(img); }
+    else art.append(el("span", "emoji", EMOJI[i % EMOJI.length]));
+    const body = el("div", "game-body");
+    body.append(el("h3", null, g.name), el("p", null, g.pitch || ""));
+    if (live) {
+      const a = el("a", "pill live", "Get it on Google Play");
+      a.href = PLAY + encodeURIComponent(g.id) + "&referrer=utm_source%3Dkealon_site";
+      a.target = "_blank"; a.rel = "noopener";
+      body.append(a);
+    } else body.append(el("span", "pill", "Coming soon"));
+    if (g.privacy) { const a = el("a", "policy", "Privacy policy"); a.href = g.privacy; body.append(a); }
+    c.append(art, body);
+    return c;
+  }
+  fetch("/games/games.json", { cache: "no-cache" })
+    .then((r) => r.ok ? r.json() : Promise.reject(r.status))
+    .then((data) => {
+      const games = (data.games || []).filter((g) => g && g.id && g.name);
+      if (!games.length) return;
+      games.sort((a, b) => (b.released === true) - (a.released === true));
+      const grid = document.getElementById("games-grid");
+      grid.replaceChildren(...games.map(card));
+      grid.querySelectorAll(".reveal").forEach((e) => io.observe(e));
+    })
+    .catch(() => {}); // keep the cards written in the page
+</script>
+</body>
 </html>
