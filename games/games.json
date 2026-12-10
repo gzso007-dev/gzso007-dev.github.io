@@ -52,15 +52,6 @@
       "privacy": "https://gzso007-dev.github.io/spacejunk-privacy/"
     },
     {
-      "id": "com.gzso.jarlings",
-      "name": "Jarlings",
-      "pitch": "Drop round plush animals in a jar, merge them bigger, and fill 12 jars in a run!",
-      "icon": "https://gzso007-dev.github.io/games/icons/jarlings.png",
-      "released": false,
-      "art": "https://gzso007-dev.github.io/games/art/jarlings.jpg",
-      "privacy": "https://gzso007-dev.github.io/jarlings-privacy/"
-    },
-    {
       "id": "com.gzso.moonshotfox",
       "name": "Moonshot Fox",
       "pitch": "A fox, a crew of beaver engineers and one goal: fly all the way to the moon!",
