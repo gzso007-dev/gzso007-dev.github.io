@@ -56,10 +56,10 @@
   .game-body { padding: 18px 20px 20px; }
   .game h3 { font-size: 1.3rem; margin-bottom: 4px; }
   .game p { color: var(--soft); font-size: .97rem; }
-  .meta { margin-top: 14px; display: flex; gap: 14px; align-items: center; font-size: .88rem; }
+  .meta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: .88rem; }
   .pill { color: var(--soft); }
   a.pill { text-decoration: none; }
-  .pill.live { background: var(--coral); color: #fff; padding: 5px 12px; border-radius: 999px; font-weight: 600; }
+  .pill.live { white-space: nowrap; background: var(--coral); color: #fff; padding: 5px 12px; border-radius: 999px; font-weight: 600; }
   .policy { color: var(--soft); }
   .policy:hover { color: var(--coral); }
 
@@ -125,20 +125,20 @@
 <section id="games">
   <div class="wrap">
     <h2>The games</h2>
-    <p class="lead">None are out yet. The first ones are heading to Google Play; the rest are still being built.</p>
+    <p class="lead">The first ones are out now on Google Play. The rest are on their way.</p>
     <div class="games-grid" id="games-grid">
       <!-- Shown only if games.json cannot be loaded; the script below replaces these cards. -->
       <article class="game">
         <div class="art t0"><span class="letter">W</span></div>
-        <div class="game-body"><h3>Wrecking Run</h3><p>Roll a wrecking ball through endless voxel towns.</p><div class="meta"><span class="pill">Coming soon</span></div></div>
+        <div class="game-body"><h3>Wrecking Run</h3><p>Roll a wrecking ball through endless voxel towns.</p><div class="meta"><a class="pill live" href="https://play.google.com/store/apps/details?id=com.wreckingrun.runner&amp;referrer=utm_source%3Dkealon_site" target="_blank" rel="noopener">Get it on Google Play</a></div></div>
       </article>
       <article class="game">
         <div class="art t1"><span class="letter">G</span></div>
-        <div class="game-body"><h3>Great Tree Village</h3><p>Grow a cosy animal town around a giant tree.</p><div class="meta"><span class="pill">Coming soon</span></div></div>
+        <div class="game-body"><h3>Great Tree Village</h3><p>Grow a cosy animal town around a giant tree.</p><div class="meta"><a class="pill live" href="https://play.google.com/store/apps/details?id=com.gzso.greattreevillage&amp;referrer=utm_source%3Dkealon_site" target="_blank" rel="noopener">Get it on Google Play</a></div></div>
       </article>
       <article class="game">
         <div class="art t2"><span class="letter">W</span></div>
-        <div class="game-body"><h3>Wobbly Zoo</h3><p>Stack wooden toy animals into the tallest wobbly tower.</p><div class="meta"><span class="pill">Coming soon</span></div></div>
+        <div class="game-body"><h3>Wobbly Zoo</h3><p>Stack wooden toy animals into the tallest wobbly tower.</p><div class="meta"><a class="pill live" href="https://play.google.com/store/apps/details?id=com.gzso.wobblyzoo&amp;referrer=utm_source%3Dkealon_site" target="_blank" rel="noopener">Get it on Google Play</a></div></div>
       </article>
     </div>
   </div>

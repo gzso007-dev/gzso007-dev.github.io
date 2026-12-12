@@ -5,7 +5,7 @@
       "name": "Great Tree Village",
       "pitch": "Grow a cosy animal town around a giant tree.",
       "icon": "https://gzso007-dev.github.io/games/icons/greattreevillage.png",
-      "released": false,
+      "released": true,
       "art": "https://gzso007-dev.github.io/games/art/greattreevillage.jpg",
       "privacy": "https://gzso007-dev.github.io/greattreevillage-privacy/"
     },
@@ -14,7 +14,7 @@
       "name": "Wrecking Run",
       "pitch": "Roll a wrecking ball through endless voxel towns.",
       "icon": "https://gzso007-dev.github.io/games/icons/wreckingrun.png",
-      "released": false,
+      "released": true,
       "art": "https://gzso007-dev.github.io/games/art/wreckingrun.jpg",
       "privacy": "https://gzso007-dev.github.io/wreckingrun-privacy/"
     },
@@ -23,7 +23,7 @@
       "name": "GobCorp",
       "pitch": "Goblins turn a little mine into an absurd industrial empire.",
       "icon": "https://gzso007-dev.github.io/games/icons/gobcorp.png",
-      "released": false,
+      "released": true,
       "privacy": "https://gzso007-dev.github.io/gobcorp-privacy/"
     },
     {
@@ -38,9 +38,18 @@
       "name": "Wobbly Zoo",
       "pitch": "Stack wooden toy animals into the tallest wobbly tower.",
       "icon": "https://gzso007-dev.github.io/games/icons/wobblyzoo.png",
-      "released": false,
+      "released": true,
       "art": "https://gzso007-dev.github.io/games/art/wobblyzoo.jpg",
       "privacy": "https://gzso007-dev.github.io/wobblyzoo-privacy/"
+    },
+    {
+      "id": "com.gzso.jarlings",
+      "name": "Roundlings",
+      "pitch": "Drop round plush animals in a jar and merge them bigger.",
+      "icon": "https://gzso007-dev.github.io/games/icons/roundlings.png",
+      "released": true,
+      "art": "https://gzso007-dev.github.io/games/art/roundlings.jpg",
+      "privacy": "https://gzso007-dev.github.io/jarlings-privacy/"
     },
     {
       "id": "com.gzso.spacejunk",
