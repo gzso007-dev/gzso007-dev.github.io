@@ -57,7 +57,7 @@
       "name": "Space Junk",
       "pitch": "Lob junk over scrap heaps, fly it through gates and topple rival raccoon forts!",
       "icon": "https://gzso007-dev.github.io/games/icons/spacejunk.png",
-      "released": false,
+      "released": true,
       "art": "https://gzso007-dev.github.io/games/art/spacejunk.jpg",
       "privacy": "https://gzso007-dev.github.io/spacejunk-privacy/"
     },
