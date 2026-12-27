@@ -71,6 +71,15 @@
       "privacy": "https://gzso007-dev.github.io/moonshotfox-privacy/"
     },
     {
+      "id": "com.gzso.paintrevival",
+      "name": "Paint Revival",
+      "pitch": "Paint a gray city back to life, from a tiny brush to a paint cannon.",
+      "icon": "https://gzso007-dev.github.io/games/icons/paintrevival.png",
+      "released": true,
+      "art": "https://gzso007-dev.github.io/games/art/paintrevival.jpg",
+      "privacy": "https://gzso007-dev.github.io/paintrevival-privacy/"
+    },
+    {
       "id": "com.gzso.cosmichoarder",
       "name": "Cosmic Hoarder",
       "pitch": "A hamster's hole swallows crumbs, cars, cities, planets and the whole universe!",
