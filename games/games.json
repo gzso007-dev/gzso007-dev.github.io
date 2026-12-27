@@ -85,7 +85,8 @@
       "pitch": "A hamster's hole swallows crumbs, cars, cities, planets and the whole universe!",
       "icon": "https://gzso007-dev.github.io/games/icons/cosmichoarder.png",
       "released": true,
-      "art": "https://gzso007-dev.github.io/games/art/cosmichoarder.jpg"
+      "art": "https://gzso007-dev.github.io/games/art/cosmichoarder.jpg",
+      "privacy": "https://gzso007-dev.github.io/cosmichoarder-privacy/"
     },
     {
       "id": "com.kealon.astrallander",
